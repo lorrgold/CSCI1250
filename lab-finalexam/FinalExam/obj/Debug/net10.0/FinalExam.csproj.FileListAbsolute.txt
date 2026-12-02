@@ -1,0 +1,15 @@
+C:\Users\angel\CSCI1250\lab-finalexam\FinalExam\bin\Debug\net10.0\FinalExam.exe
+C:\Users\angel\CSCI1250\lab-finalexam\FinalExam\bin\Debug\net10.0\FinalExam.deps.json
+C:\Users\angel\CSCI1250\lab-finalexam\FinalExam\bin\Debug\net10.0\FinalExam.runtimeconfig.json
+C:\Users\angel\CSCI1250\lab-finalexam\FinalExam\bin\Debug\net10.0\FinalExam.dll
+C:\Users\angel\CSCI1250\lab-finalexam\FinalExam\bin\Debug\net10.0\FinalExam.pdb
+C:\Users\angel\CSCI1250\lab-finalexam\FinalExam\obj\Debug\net10.0\FinalExam.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\angel\CSCI1250\lab-finalexam\FinalExam\obj\Debug\net10.0\FinalExam.AssemblyInfoInputs.cache
+C:\Users\angel\CSCI1250\lab-finalexam\FinalExam\obj\Debug\net10.0\FinalExam.AssemblyInfo.cs
+C:\Users\angel\CSCI1250\lab-finalexam\FinalExam\obj\Debug\net10.0\FinalExam.csproj.CoreCompileInputs.cache
+C:\Users\angel\CSCI1250\lab-finalexam\FinalExam\obj\Debug\net10.0\FinalExam.sourcelink.json
+C:\Users\angel\CSCI1250\lab-finalexam\FinalExam\obj\Debug\net10.0\FinalExam.dll
+C:\Users\angel\CSCI1250\lab-finalexam\FinalExam\obj\Debug\net10.0\refint\FinalExam.dll
+C:\Users\angel\CSCI1250\lab-finalexam\FinalExam\obj\Debug\net10.0\FinalExam.pdb
+C:\Users\angel\CSCI1250\lab-finalexam\FinalExam\obj\Debug\net10.0\FinalExam.genruntimeconfig.cache
+C:\Users\angel\CSCI1250\lab-finalexam\FinalExam\obj\Debug\net10.0\ref\FinalExam.dll
